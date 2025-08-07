@@ -1,0 +1,32 @@
+{
+  "valid_credentials": {
+    "email": "aiennatest@gmail.com",
+    "password": "Zafirah@28"
+  },
+  "empty_fields": {
+    "email": "",
+    "password": "",
+    "email_error": "Email id is Required!",
+    "password_error": "Password is required"
+  },
+  "wrong_email": {
+    "email": "wrong@email.com",
+    "password": "Zafirah@28",
+    "error": "Request failed with status code 404"
+  },
+  "invalid_email_format": {
+    "email": "invalidemailformat",
+    "password": "Zafirah@28",
+    "email_error": "Not a valid Email"
+  },
+  "wrong_password": {
+    "email": "aiennatest@gmail.com",
+    "password": "wrongPassword123",
+    "error": "Request failed with status code 404"
+  },
+  "short_password": {
+    "email": "aiennatest@gmail.com",
+    "password": "12345",
+    "password_error": "Password must be at least 8 characters long"
+  }
+}
